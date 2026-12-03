@@ -10,7 +10,7 @@ Backend & AI Systems Engineer • Python • Django / FastAPI • AI Agents • 
 <p align="center">
 Most AI agents can answer questions. I build AI systems that <b>take action</b> —<br/>
 they call APIs, process payments, route emails, and run reliably in production.<br/><br/>
-⭐ <b>Top Rated on Upwork</b> · 100% Job Success · 240+ billed hours
+⭐ <b>Top Rated on Upwork</b> · 100% Job Success
 </p>
 
 ---
@@ -101,7 +101,6 @@ These projects deal with real-world constraints:
 **Client work highlights** (private repos — details on request):
 - 🤖 AI-powered payment automation platform — Django + n8n + Mercado Pago, intelligent webhook routing and subscription management
 - 🧠 Multi-agent system — LangGraph + LangChain with custom tools and memory
-- 📧 AI email triage — OpenAI classification, confidence scoring, automated routing, human fallback
 - 🔌 Claude Skills connected to live backend services through n8n webhooks
 
 ---
