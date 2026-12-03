@@ -20,7 +20,6 @@ they call APIs, process payments, route emails, and run reliably in production.<
 ### AI & LLM Systems
 - AI agents built with **LangGraph** and **LangChain** — custom tools, memory management, production-ready orchestration
 - LLM integrations (**OpenAI**, **Claude / MCP**) connected to real business operations, not isolated chatbots
-- AI email triage: classification, confidence scoring, automated routing, human fallback
 - **n8n** workflows bridging LLMs, webhooks, and backend services
 
 ### Backend Engineering
