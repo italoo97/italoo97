@@ -9,7 +9,7 @@ Backend & AI Systems Engineer • Python • Django / FastAPI • AI Agents • 
 
 <p align="center">
 Most AI agents can answer questions. I build AI systems that <b>take action</b> —<br/>
-they call APIs, process payments, route emails, and run reliably in production.<br/><br/>
+they call APIs, process payments and run reliably in production.<br/><br/>
 ⭐ <b>Top Rated on Upwork</b> · 100% Job Success
 </p>
 
@@ -54,7 +54,7 @@ they call APIs, process payments, route emails, and run reliably in production.<
 <div align="center">
   <img src="https://cdn.simpleicons.org/langchain/white" width="50" title="LangChain"/>
   <img src="https://cdn.simpleicons.org/langgraph/white" width="50" title="LangGraph"/>
-  <img src="https://cdn.simpleicons.org/openai" width="50" title="OpenAI API"/>
+  <img src="https://cdn.simpleicons.org/openai/white" width="50" title="OpenAI API"/>
   <img src="https://cdn.simpleicons.org/claude" width="50" title="Claude API"/>
   <img src="https://cdn.simpleicons.org/modelcontextprotocol/white" width="50" title="MCP (Model Context Protocol)"/>
   <img src="https://cdn.simpleicons.org/n8n" width="50" title="n8n"/>
@@ -72,7 +72,7 @@ they call APIs, process payments, route emails, and run reliably in production.<
 
 ### Tooling & Infra
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/npm/@thesvg/icons/icons/cloudflare-workers.svg" width="50" title="Cloudflare Workers"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg" width="50" title="Cloudflare Workers"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="50" title="Docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="50" title="GitHub Actions"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="50" title="Linux"/>
@@ -84,10 +84,10 @@ they call APIs, process payments, route emails, and run reliably in production.<
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/telegram_n8n&description_lines_count=2&theme=moltack" />
   <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/study-mcp&description_lines_count=2&theme=moltack"/>
-  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/Ticket_System&description_lines_count=2&theme=moltack"/>
-  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/car_api&description_lines_count=2&theme=moltack"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/curl_url&description_lines_count=2&theme=moltack"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/nexo-assist&description_lines_count=2&theme=moltack"/>
   <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/Agent-Invest&description_lines_count=2&theme=moltack"/>
-  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/gesscar&description_lines_count=2&theme=moltack"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=italoo97&repo=italoo97/medical_agent&description_lines_count=2&theme=moltack"/>
 </div>
 
 These projects deal with real-world constraints:
